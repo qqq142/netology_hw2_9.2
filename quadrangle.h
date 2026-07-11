@@ -1,0 +1,18 @@
+#ifndef QUADRANGLE_H
+#define QUADRANGLE_H
+
+#include "figure.h"
+
+class Quadrangle : public Figure {
+protected:
+    double a, b, c, d;
+    double A, B, C, D;
+
+public:
+    Quadrangle(double a, double b, double c, double d, double A, double B, double C, double D);
+
+    bool check() const override;
+    void print_info() const override;
+};
+
+#endif
